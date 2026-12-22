@@ -1527,34 +1527,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmisoundfx",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/soundfx/libmisoundfx.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    relative_install_path: "soundfx",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "camera.device@1.0-impl",
     owner: "xiaomi",
     strip: {
@@ -7113,51 +7085,6 @@ prebuilt_rfsa {
     filename: "libsnpe_dsp_v66_domains_v2_skel.so",
     owner: "xiaomi",
     src: "proprietary/vendor/lib/rfsa/adsp/libsnpe_dsp_v66_domains_v2_skel.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "misound_karaoke_res",
-    filename: "misound_karaoke_res.bin",
-    owner: "xiaomi",
-    src: "proprietary/vendor/lib/rfsa/adsp/misound_karaoke_res.bin",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "misound_karaokemix_res",
-    filename: "misound_karaokemix_res.bin",
-    owner: "xiaomi",
-    src: "proprietary/vendor/lib/rfsa/adsp/misound_karaokemix_res.bin",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "misound_res",
-    filename: "misound_res.bin",
-    owner: "xiaomi",
-    src: "proprietary/vendor/lib/rfsa/adsp/misound_res.bin",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "misound_res_headphone",
-    filename: "misound_res_headphone.bin",
-    owner: "xiaomi",
-    src: "proprietary/vendor/lib/rfsa/adsp/misound_res_headphone.bin",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "misound_res_spk",
-    filename: "misound_res_spk.bin",
-    owner: "xiaomi",
-    src: "proprietary/vendor/lib/rfsa/adsp/misound_res_spk.bin",
     relative_install_path: "adsp",
     soc_specific: true,
 }

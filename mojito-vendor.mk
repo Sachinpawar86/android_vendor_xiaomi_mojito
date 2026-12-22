@@ -389,7 +389,6 @@ PRODUCT_PACKAGES += \
     libadm \
     libdrc \
     libsurround_3mic_proc \
-    libmisoundfx \
     camera.device@1.0-impl \
     camera.device@3.2-impl \
     camera.device@3.3-impl \
@@ -586,11 +585,6 @@ PRODUCT_PACKAGES += \
     libmialgo_rfs_cdsp_skel \
     libsnpe_dsp_v65_domains_v2_skel \
     libsnpe_dsp_v66_domains_v2_skel \
-    misound_karaoke_res \
-    misound_karaokemix_res \
-    misound_res \
-    misound_res_headphone \
-    misound_res_spk \
     com.qualcomm.qti.improvetouch.service \
     android.hardware.camera.provider@2.4-service_64 \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
